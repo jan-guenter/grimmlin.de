@@ -1,6 +1,6 @@
 # grimmlin.de
 
-This is teh source of the website https://grimmlin.de
+This is the source of the website https://grimmlin.de
 
 It is build using [Next.js](https://nextjs.org)
 

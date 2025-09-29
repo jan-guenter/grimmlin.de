@@ -24,7 +24,7 @@ export default function Home() {
         </div>
 
         <div className="flex flex-col lg:flex-row lg:items-center lg:gap-12 mb-16">
-          <div className="flex-1 space-y-4 order-2 lg:space-y-6 lg:order-1">
+          <div className="flex-1 space-y-2 order-2 lg:space-y-6 lg:order-1">
             <RulePanel no={1} />
             <RulePanel no={2} />
             <RulePanel no={3} />

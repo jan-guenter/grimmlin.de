@@ -1,6 +1,6 @@
 import { cn } from "@/lib/utils"
 import { SunIcon, UtensilsIcon, DropletIcon, BanIcon, LucideProps } from "lucide-react"
-import { EpicFail } from "./epic-fail"
+import { EpicFail } from "@/components/epic-fail"
 import { Metal_Mania } from "next/font/google"
 
 const metalMania = Metal_Mania({
@@ -41,20 +41,20 @@ function RuleText({ no, ...props }: RuleNumberProp & React.ComponentProps<"div">
 export function RulePanel({ no, className, ...props }: RuleNumberProp & React.ComponentProps<"div">) {
     return (
         <div
-            className={cn(className, "skew-x-0", "hover:skew-x-2", "bg-card", "border", "border-border", "rounded-lg", "p-6", "shadow-lg")}
+            className={cn(className, "skew-x-0", "hover:skew-x-2", "bg-card", "border", "border-border", "rounded-lg", "p-4", "shadow-lg")}
             {...props}
             >
               <div className="flex gap-6">
                 <div className="flex-initial grid items-center justify-items-center">
-                  <RuleIcon no={no} className="col-start-1 row-start-1 w-15 h-15" />
-                  <BanIcon className="col-start-1 row-start-1 w-30 h-30 text-destructive" />
+                  <RuleIcon no={no} className="col-start-1 row-start-1 w-16 h-16" />
+                  <BanIcon className="col-start-1 row-start-1 w-32 h-32 text-destructive" />
                 </div>
                 <div className="grid">
                   <div className="flex flex-col my-auto gap-3 col-start-1 row-start-1">
                     <h2 className={`text-4xl flex-initial ${ metalMania.className }`}>Rule {no}</h2>
                     <RuleText no={no} className="flex-1 text-2xl" />
                   </div>
-                  { no === 1 && <EpicFail className="col-start-1 row-start-1 h-30 justify-self-center scale-100 transition-all dark:scale-0" style={{ fill: "var(--color-destructive)", fillOpacity: .9, stroke: "none" }} /> }
+                  { no === 1 && <EpicFail className="col-start-1 row-start-1 h-32 justify-self-center scale-100 transition-all dark:scale-0" style={{ fill: "var(--color-destructive)", fillOpacity: .9, stroke: "none" }} /> }
                 </div>
               </div>
         </div>

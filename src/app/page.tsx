@@ -33,7 +33,7 @@ export default function Home() {
           <div className="flex-shrink-0 mb-8 order-1 lg:mb-0 text-center lg:text-left lg:order-2">
             <div className="grid bg-card mx-auto lg:mx-0 border border-border rounded-lg shadow-2xl">
               <Image
-                src="/grimmlin_light.png"
+                src="grimmlin_light.png"
                 alt="Grimmlin"
                 width={400}
                 height={538}
@@ -46,7 +46,7 @@ export default function Home() {
                 priority
               />
               <Image
-                src="/grimmlin_dark.png"
+                src="grimmlin_dark.png"
                 alt="Grimmlin"
                 width={400}
                 height={538}

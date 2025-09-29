@@ -9,13 +9,13 @@ It is build using [Next.js](https://nextjs.org)
 First, install the dependencies:
 
 ```bash
-npm iinstall
+npm install
 # or
-yarn iinstall
+yarn install
 # or
-pnpm iinstall
+pnpm install
 # or
-bun iinstall
+bun install
 ```
 
 then, run the development server:

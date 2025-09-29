@@ -33,6 +33,10 @@ jobs:
       - name: Build project
         run: npm run lint
 
+      - name: Add basePath forpages deployment
+        run: |
+          sed -i 's|basePath:.*,|basePath: /grimmlin.de"|g' next.config.ts
+
       - name: Build project
         run: npm run build
 

@@ -35,7 +35,7 @@ jobs:
 
       - name: Add basePath forpages deployment
         run: |
-          sed -i 's|basePath:.*,|basePath: /grimmlin.de"|g' next.config.ts
+          sed -i 's|basePath:.*,|basePath: "/grimmlin.de"|g' next.config.ts
 
       - name: Build project
         run: npm run build
